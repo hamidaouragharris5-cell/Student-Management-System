@@ -1,6 +1,6 @@
 Student Management System
 
-Project Status: Initial
+Project Status: Developed & Reviewed [SHA: 1997]
 
 This project manages student records.
 
